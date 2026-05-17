@@ -1,0 +1,93 @@
+body {
+  margin: 1rem;
+  padding: 2rem;
+  border: 0.2rem solid orange;
+  border-radius: 5px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.5rem;
+  color: black;
+  margin: 1.5rem 1rem 0px;
+}
+
+#question{
+    text-align: center;
+  background-color: rgba(255, 68, 0, 0.806);
+  border-radius: 4px;
+  margin: 1.5rem;
+  padding: 1rem;
+  font-size: 1.5rem;
+  color: white;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.optt{
+  display: flex;
+  justify-content: center;
+  margin-top: 1.8rem;
+}
+
+#options{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    padding: 1rem;
+    background-color: gray;
+    width: 50%;
+    border-radius: 5px;
+}
+
+.optionbutton{
+  padding: 0.8rem;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  width: 60%;
+}
+
+.optionbutton:hover{
+  transform: scale(1.1);
+  transition-duration: 0.3s;
+  background-color: rgba(255, 89, 0, 0.88);
+  color: white;
+  border: 0px;
+}
+
+#score{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.nextbutflex{
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+  /* border: 2px solid black ; */
+  width: 65%;
+  margin: 0px 110px;
+}
+
+.next{
+  background-color: rgb(0, 85, 255);
+  border: 0px;
+  border-radius: 10%;
+  padding: 0.8rem;
+  color: white;
+  font-weight: bold;
+  /* border: 2px solid black;; */
+}
+
+.next:hover{
+  background-color: rgb(0, 0, 255);
+  transition-duration: 0.3s;
+  transform: scale(1.1);
+  /* border-radius: 50%; */
+  filter: drop-shadow(0px 0px 5px rgb(53, 53, 190));
+}
